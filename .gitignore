@@ -1,0 +1,45 @@
+# Sensitive data
+.env
+
+# MacOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Python
+**/__pycache__/
+**/venv/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+.pytest_cache/
+
+# Java (Maven & Gradle)
+**/target/
+**/build/
+**/*.class
+.project
+.classpath
+.factorypath
+.settings/
+bin/
+.gradle/
+
+# Go
+**/go/v1/main
+**/go/v2/main
+**/vendor/
+
+# C++ (CMake)
+**/cpp/v2/build/
+**/cpp/v2/CMakeFiles/
+**/cpp/v2/CMakeCache.txt
+**/cpp/v2/Makefile
+**/cpp/v2/cmake_install.cmake
+
+# Logs and large test files
+test/*.log
+test/*.zip
+*.log
